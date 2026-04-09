@@ -1,0 +1,97 @@
+[
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug/Driver/hardware/NEO-M8N-0-10/GPS.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug/ti_msp_dl_config.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/CLOCK/clock.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/KEY/KEY.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/hardware/I2C_SOFT_OLED/oled_software_i2c.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/hardware/OLED/sh1106.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/hardware/Ultrasonic/ultrasonic_gpio.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/hardware/motor/motor.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/software/HostComm/HostComm.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/software/OneNet/onenet_data.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/software/PID/pid.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/software/UART/UART.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/software/UART-4G/UART_4G.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/software/UART_K230/UART_K230.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/software/UART_XDS_PC/UART_XDS_PC.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/empty.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/hardware/ICM20948/ICM20948.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/hardware/ICM20948/DMP/icm20948_dmp_driver.c"
+   },
+   {
+      "directory" : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang\" -I\"C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"D:/TI/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/aaa/workspace_ccstheia/empty_LP_MSPM0G3507_nortos_ticlang/Driver/hardware/ICM20948/ICM20948_isr.c"
+   }
+]
